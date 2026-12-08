@@ -1,2 +1,4 @@
 DATA/users.txt
 secrets.toml
+DATA/app.db
+__pycache__/
